@@ -2,6 +2,6 @@ _Welcome to the hello-world wiki!_
 
 ## Hello World!
 
-## _Hello World!_
+## _Hello World!_ *Hello World!*
 
-## __Hello World!__
+## __Hello World!__ **Hello World!**
