@@ -5,4 +5,4 @@ _Welcome to the hello-world wiki!_
 ## _Hello World!_ *Hello World!*
 
 
-[Page 2](page-two)
+[Page 2](Page-Two)
